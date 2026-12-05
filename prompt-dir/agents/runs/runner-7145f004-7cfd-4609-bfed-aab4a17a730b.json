@@ -1,0 +1,16 @@
+{
+  "agent_id": "runner-7145f004-7cfd-4609-bfed-aab4a17a730b",
+  "created_at": "2026-12-05T18:47:59.879422Z",
+  "environment_snapshot_id": "env-82fbbdd5d1bdb65818adb2bdd05c5b4a52bd67e71854b82dc04ad40e1406aebd",
+  "item_id": "95d039a9-fe87-47b4-a23d-9fc0429e10ba",
+  "role": "prompt-dir/agents/roles/architecture.md",
+  "runtime": {
+    "capability_tier": "high",
+    "hostname": "Scotts-M1---2026.local",
+    "model": "Mistral-Small-24B-Instruct-2501-4bit",
+    "platform": "macOS-26.7.3-arm64-arm-64bit-Mach-O",
+    "provider": "omlx",
+    "python": "3.13.0"
+  },
+  "schema_version": 1
+}

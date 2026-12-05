@@ -1,0 +1,22 @@
+{
+  "agent_id": "runner-7145f004-7cfd-4609-bfed-aab4a17a730b",
+  "base_commit": "0da608d9964687bb72bb6dfdc24f117f84e5923d",
+  "claimed_at": "2026-12-05T18:47:59.879422Z",
+  "environment_snapshot_id": "env-82fbbdd5d1bdb65818adb2bdd05c5b4a52bd67e71854b82dc04ad40e1406aebd",
+  "expires_at": "2026-12-06T00:47:59.879422Z",
+  "generation": 1,
+  "item_id": "95d039a9-fe87-47b4-a23d-9fc0429e10ba",
+  "item_type": "prompt",
+  "lease_id": "a7b6b74b-d9b4-47ae-9651-32d7538a388b",
+  "producer_runtime": {
+    "capability_tier": "high",
+    "model": "Mistral-Small-24B-Instruct-2501-4bit",
+    "provider": "omlx"
+  },
+  "renewal_count": 0,
+  "renewed_at": "2026-12-05T18:47:59.879422Z",
+  "role_path": "prompt-dir/agents/roles/architecture.md",
+  "schema_version": 1,
+  "target_path": "prompt-dir/prompts/level-1/rhl_project_design_v0.1.md",
+  "work_branch": "work/prompt-95d039a9-fe87-47b4-a23d-9fc0429e10ba/runner-7145f004-7cfd-4609-bfed-aab4a17a730b-a7b6b74b"
+}
