@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "description": "Role-specific provider and model routing used when no model is specified. The configured routes are intentional and do not silently fall back across providers. Codex uses the model configured for the local Codex CLI; oMLX model IDs are discovered from its API.",
+  "roles": {
+    "architecture": [
+      { "provider": "omlx", "model": "Mistral-Small-24B-Instruct-2501-4bit", "capability_tier": "high" }
+    ],
+    "decomposition": [
+      { "provider": "codex", "capability_tier": "frontier" }
+    ],
+    "coding": [
+      { "provider": "omlx", "model": "Mistral-Small-24B-Instruct-2501-4bit", "capability_tier": "high" }
+    ],
+    "refactor": [
+      { "provider": "omlx", "model": "Mistral-Small-24B-Instruct-2501-4bit", "capability_tier": "high" }
+    ],
+    "review": [
+      { "provider": "omlx", "model": "Mistral-Small-24B-Instruct-2501-4bit", "capability_tier": "high" }
+    ]
+  },
+  "model_aliases": {
+    "mistral": "Mistral-Small-24B-Instruct-2501-4bit",
+    "llama": "Llama-3.1-8B-Instruct-4bit"
+  }
+}
