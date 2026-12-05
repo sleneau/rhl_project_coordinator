@@ -1,0 +1,40 @@
+{
+  "approval_policy": "human-required",
+  "code_snapshot_id": null,
+  "coordination_candidate_commit": "013cea147ff285d2de20e673a01f4a1f2079e3a3",
+  "coordination_work_branch": "work/prompt-95d039a9-fe87-47b4-a23d-9fc0429e10ba/runner-e3eaf0b4-03fa-4899-8648-fe087602c2f4-37ab0ffe",
+  "created_at": "2026-12-05T22:10:40.936295Z",
+  "decision_history": [],
+  "human_notes": [],
+  "item_id": "95d039a9-fe87-47b4-a23d-9fc0429e10ba",
+  "item_type": "prompt",
+  "phase": "awaiting-reviewer",
+  "producer_agent_id": "runner-e3eaf0b4-03fa-4899-8648-fe087602c2f4",
+  "producer_lease_generation": 1,
+  "producer_lease_id": "37ab0ffe-88e6-4002-8c5f-809652cb9219",
+  "review_id": "review-7499509d-1b63-4bb9-bd92-a89d4a1dab90",
+  "reviewer_agent_id": null,
+  "reviewer_verdict": null,
+  "schema_version": 1,
+  "status": "processing",
+  "submission_environment_snapshot_id": "env-b9fc9ed19260efa01461c36ecf147e43d83d9265ca8bda2215e7422d048a1014",
+  "target_git_blob": "e0e1b0cfea00d5e90740f9ea4e9558d271141a3f",
+  "target_path": "prompt-dir/prompts/level-1/rhl_project_design_v0.1.md",
+  "validation_result": {
+    "code_snapshot_count": 0,
+    "dependency_record_count": 0,
+    "design_decision_count": 4,
+    "environment_snapshot_count": 23,
+    "prompt_count": 17,
+    "review_count": 0,
+    "task_count": 0,
+    "technology_decision_count": 1,
+    "valid": true
+  },
+  "validation_summary": [
+    "coordination workspace invariants passed",
+    "All 16 child parent/WBS/type/status/digest checks passed; plan links resolve; root source content and digest unchanged.",
+    "Committed artifact whitespace check passed; core/store/later scope, source ambiguities and security/persistence boundaries documented.",
+    "Workspace validation passed: 17 prompts, 5 decisions, 0 coding tasks, no product code snapshot."
+  ]
+}
