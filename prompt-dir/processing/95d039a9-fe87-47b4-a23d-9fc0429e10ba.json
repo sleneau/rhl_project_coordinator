@@ -1,0 +1,22 @@
+{
+  "agent_id": "runner-e3eaf0b4-03fa-4899-8648-fe087602c2f4",
+  "base_commit": "961465755dbd33cbea46eb3b630f945a5a7e1b25",
+  "claimed_at": "2026-12-05T22:01:33.180168Z",
+  "environment_snapshot_id": "env-43401fbb3dd83bce8e760ce4b48f969832ec04f6469e6c1d34aef5340a6868ff",
+  "expires_at": "2026-12-06T04:01:33.180168Z",
+  "generation": 1,
+  "item_id": "95d039a9-fe87-47b4-a23d-9fc0429e10ba",
+  "item_type": "prompt",
+  "lease_id": "37ab0ffe-88e6-4002-8c5f-809652cb9219",
+  "producer_runtime": {
+    "capability_tier": "frontier",
+    "model": "gpt-6.1-sol",
+    "provider": "codex"
+  },
+  "renewal_count": 0,
+  "renewed_at": "2026-12-05T22:01:33.180168Z",
+  "role_path": "prompt-dir/agents/roles/architecture.md",
+  "schema_version": 1,
+  "target_path": "prompt-dir/prompts/level-1/rhl_project_design_v0.1.md",
+  "work_branch": "work/prompt-95d039a9-fe87-47b4-a23d-9fc0429e10ba/runner-e3eaf0b4-03fa-4899-8648-fe087602c2f4-37ab0ffe"
+}

@@ -1,0 +1,15 @@
+{
+  "actor_id": "runner-e3eaf0b4-03fa-4899-8648-fe087602c2f4",
+  "created_at": "2026-12-05T22:01:33.180168Z",
+  "details": {
+    "generation": 1,
+    "lease_id": "37ab0ffe-88e6-4002-8c5f-809652cb9219",
+    "work_branch": "work/prompt-95d039a9-fe87-47b4-a23d-9fc0429e10ba/runner-e3eaf0b4-03fa-4899-8648-fe087602c2f4-37ab0ffe"
+  },
+  "environment_snapshot_id": "env-43401fbb3dd83bce8e760ce4b48f969832ec04f6469e6c1d34aef5340a6868ff",
+  "event_id": "event-20261205T220133.180168Z-353ee3de-46ec-4559-a9d3-cceb58b8a237",
+  "event_type": "producer-claimed",
+  "item_id": "95d039a9-fe87-47b4-a23d-9fc0429e10ba",
+  "review_id": null,
+  "schema_version": 1
+}
