@@ -1,0 +1,17 @@
+{
+  "case_id": "investigation-712b86be-91ed-4802-8658-ee18a5e90bab",
+  "created_at": "2026-12-05T21:59:13.972377Z",
+  "environment_snapshot_id": "env-dad51517f6e830c7e7411158442f7ebfd624101ef8b490b68ce78195e4f22666",
+  "failure_records": [
+    "prompt-dir/failure-ledger/95d039a9-fe87-47b4-a23d-9fc0429e10ba-g000001.json"
+  ],
+  "human_id": "scottleneau",
+  "instructions": null,
+  "investigation_agent_id": "codex-operator-recovery",
+  "item_id": "95d039a9-fe87-47b4-a23d-9fc0429e10ba",
+  "item_path": "prompt-dir/prompts/level-1/rhl_project_design_v0.1.md",
+  "item_type": "prompt",
+  "resolution": "retry",
+  "schema_version": 1,
+  "summary": "The user requested recovery and restart after reviewing the stalled-run diagnosis. The architecture model produced a generic outline and confirmation request without artifacts or submission; its process exited and the runner falsely reported success. The abandoned producer lease has been released with pf-fail. Runner commit 99fb360 now verifies published submission evidence and passed 18 tests. Retry the unchanged original project prompt with authenticated Codex gpt-6.1-sol instead of the local Mistral route."
+}

@@ -1,0 +1,15 @@
+{
+  "actor_id": "codex-operator-recovery",
+  "created_at": "2026-12-05T21:59:13.972377Z",
+  "details": {
+    "case_id": "investigation-712b86be-91ed-4802-8658-ee18a5e90bab",
+    "human_id": "scottleneau",
+    "resolution": "retry"
+  },
+  "environment_snapshot_id": null,
+  "event_id": "event-20261205T215913.972377Z-04b3ba3b-66f2-421b-b70f-0910abfd9936",
+  "event_type": "investigation-resolved",
+  "item_id": "95d039a9-fe87-47b4-a23d-9fc0429e10ba",
+  "review_id": null,
+  "schema_version": 1
+}
