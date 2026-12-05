@@ -350,6 +350,19 @@ class Workspace:
             atomic_write_text(self.root / "ui" / filename, content)
         return [f"ui/{filename}" for filename in assets]
 
+    def refresh_runtime(self) -> list[str]:
+        """Copy this checkout's deterministic runtime into the workspace."""
+
+        source_directory = Path(__file__).resolve().parent
+        runtime_directory = self.prompt_dir / "tools" / "prompt_factory"
+        runtime_directory.mkdir(parents=True, exist_ok=True)
+        updated: list[str] = []
+        for source in sorted(source_directory.glob("*.py")):
+            target = runtime_directory / source.name
+            atomic_write_text(target, source.read_text(encoding="utf-8"))
+            updated.append(self.relative(target))
+        return updated
+
     def create_agent_record(
         self,
         agent_id: str,

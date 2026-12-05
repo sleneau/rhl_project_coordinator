@@ -272,6 +272,12 @@ def build_parser() -> argparse.ArgumentParser:
     ui_update = subparsers.add_parser("ui-update", help="replace generated dashboard assets")
     ui_update.add_argument("working_dir")
 
+    workspace_update = subparsers.add_parser(
+        "workspace-update",
+        help="refresh the copied deterministic runtime and dashboard from this checkout",
+    )
+    workspace_update.add_argument("working_dir")
+
     decision = subparsers.add_parser("decision", help="add or list sharded project decisions")
     decision_sub = decision.add_subparsers(dest="decision_command", required=True)
     decision_add = decision_sub.add_parser("add")
@@ -645,6 +651,12 @@ def run(arguments: argparse.Namespace) -> Any:
         return {"repaired": ["todo.md", "prerequisites.json", "graph-database.json", "technology-decisions.json", "design-decisions.json"]}
     if command == "ui-update":
         return {"updated": workspace.refresh_ui_assets(), "note": "Review and commit the refreshed dashboard assets on the coordination branch."}
+    if command == "workspace-update":
+        updated = workspace.refresh_runtime() + workspace.refresh_ui_assets()
+        return {
+            "updated": updated,
+            "note": "Review and commit the refreshed runtime and dashboard assets on the coordination branch.",
+        }
     if command == "serve":
         serve(workspace, host=arguments.host, port=arguments.port)
         return {"stopped": True}

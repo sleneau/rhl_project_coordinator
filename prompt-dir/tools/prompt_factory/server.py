@@ -20,6 +20,7 @@ from .investigation import (
     prepare_investigation,
     resolve_investigation,
 )
+from .investigation_chat import available_investigation_agents, discuss_investigation
 from .reviews import ReviewWorkflow, find_review, list_reviews
 from .decisions import render_decisions
 from .gitops import commit_environment, git
@@ -247,6 +248,11 @@ def serve(workspace: Workspace, *, host: str = "127.0.0.1", port: int = 8765) ->
                     self._json({"error": "PF_FORBIDDEN", "message": "Invalid session token"}, 403)
                     return
                 self._json(inspect_workspace(workspace))
+            elif route == "/api/investigation-agents":
+                if self.headers.get("X-Prompt-Factory-Token") != token:
+                    self._json({"error": "PF_FORBIDDEN", "message": "Invalid session token"}, 403)
+                    return
+                self._json(available_investigation_agents())
             elif route.startswith("/api/investigations/"):
                 if self.headers.get("X-Prompt-Factory-Token") != token:
                     self._json({"error": "PF_FORBIDDEN", "message": "Invalid session token"}, 403)
@@ -459,6 +465,16 @@ def serve(workspace: Workspace, *, host: str = "127.0.0.1", port: int = 8765) ->
                         resolution=str(body["resolution"]),
                         summary=str(body["summary"]),
                         instructions=body.get("instructions"),
+                    )
+                    self._json(result)
+                    return
+                if len(parts) == 4 and parts[:2] == ["api", "investigations"] and parts[3] == "chat":
+                    result = discuss_investigation(
+                        workspace,
+                        item_id=unquote(parts[2]),
+                        provider=str(body.get("provider") or ""),
+                        model=str(body.get("model") or ""),
+                        raw_messages=body.get("messages"),
                     )
                     self._json(result)
                     return
