@@ -2,11 +2,13 @@ from __future__ import annotations
 
 import argparse
 import io
+import json
+import subprocess
 import unittest
 from contextlib import redirect_stdout
 from tempfile import TemporaryDirectory
 from pathlib import Path
-from unittest.mock import patch
+from unittest.mock import Mock, patch
 
 from loops import run_agents
 
@@ -130,6 +132,129 @@ class RunnerTests(unittest.TestCase):
         self.assertTrue(any('env_key="OMLX_API_KEY"' in argument for argument in command))
         self.assertNotIn("local-test-key", command)
         self.assertEqual(environment["OMLX_API_KEY"], "local-test-key")
+
+
+class SubmissionVerificationTests(unittest.TestCase):
+    def setUp(self) -> None:
+        self.temporary = TemporaryDirectory()
+        self.addCleanup(self.temporary.cleanup)
+        base = Path(self.temporary.name)
+        self.root = base / "checkout"
+        self.root.mkdir()
+        self.remote = base / "remote.git"
+        self.git("init", "-b", "main")
+        self.git("config", "user.name", "Test")
+        self.git("config", "user.email", "test@example.com")
+        self.git("commit", "--allow-empty", "-m", "Initial state")
+        self.git("init", "--bare", str(self.remote))
+        self.git("remote", "add", "origin", str(self.remote))
+        self.git("push", "-u", "origin", "main")
+        self.claim = {"item_id": "prompt-1", "lease_id": "lease-1", "generation": 1}
+        self.manifest = {
+            "review_id": "review-1", "item_id": "prompt-1",
+            "producer_agent_id": "producer-1", "producer_lease_id": "lease-1",
+            "coordination_candidate_commit": self.git("rev-parse", "HEAD").strip(),
+            "status": "processing", "phase": "awaiting-reviewer",
+        }
+
+    def git(self, *args: str) -> str:
+        return subprocess.run(
+            ["git", *args], cwd=self.root, text=True, capture_output=True, check=True,
+        ).stdout
+
+    def write(self, path: str, value: dict) -> None:
+        target = self.root / path
+        target.parent.mkdir(parents=True, exist_ok=True)
+        target.write_text(json.dumps(value), encoding="utf-8")
+
+    def publish(self) -> None:
+        self.git("add", "-A")
+        self.git("commit", "-m", "Publish protocol records")
+        self.git("push", "origin", "main")
+
+    def verify(self, *, stage: str = "producer", agent_id: str = "producer-1") -> str:
+        return run_agents.verify_submission(
+            root=self.root, config={}, claim=self.claim, stage=stage, agent_id=agent_id,
+        )
+
+    def test_zero_exit_without_submission_is_not_completion(self) -> None:
+        with self.assertRaisesRegex(run_agents.RunnerError, "without a published producer submission"):
+            self.verify()
+
+    def test_runner_records_failure_instead_of_success_when_submission_is_missing(self) -> None:
+        claim = {**self.claim, "role_path": "agents/architecture.md"}
+        candidate = {**claim, "stage": "producer", "kind": "prompt"}
+        process = Mock(returncode=0, stdin=io.StringIO(), stdout=io.StringIO("Please confirm.\n"))
+        process.poll.return_value = 0
+        tools = self.root / "tools"
+        tools.mkdir()
+        (tools / "pf-fail").touch()
+        recorder = run_agents.RunRecorder(self.root / "record.txt")
+        with (
+            redirect_stdout(io.StringIO()),
+            patch.object(run_agents, "claim_candidate", return_value=claim),
+            patch.object(run_agents, "make_prompt", return_value="Work on this claim"),
+            patch.object(run_agents, "invocation_command", return_value=(["codex", "-"], {})),
+            patch.object(run_agents.subprocess, "Popen", return_value=process),
+            patch.object(run_agents, "LeaseHeartbeat") as heartbeat,
+            patch.object(run_agents, "verify_submission", side_effect=run_agents.RunnerError("missing submission")),
+            patch.object(run_agents, "run_json", return_value={}) as fail_tool,
+        ):
+            heartbeat.return_value.error = None
+            result = run_agents.execute_agent(
+                args=run_agents.parse_args([str(self.root)]), root=self.root, tools_dir=tools,
+                code_dir=self.root, candidate=candidate,
+                runtime={"provider": "codex", "model": ""}, agent_id="producer-1", config={},
+                recorder=recorder, scheduler=run_agents.ScheduleClock(300, recorder),
+            )
+        recorder.close()
+        self.assertEqual(result, 1)
+        failure_command = fail_tool.call_args.args[0]
+        self.assertIn(str(tools / "pf-fail"), failure_command)
+        self.assertIn("lease-1", failure_command)
+        output = (self.root / "record.txt").read_text()
+        self.assertNotIn("SUCCESS", output)
+        self.assertIn("FAILURE RECORDED", output)
+
+    def test_unpublished_manifest_is_not_completion(self) -> None:
+        self.write("reviews/pending/review-1.json", self.manifest)
+        self.git("add", "-A")
+        self.git("commit", "-m", "Unpublished submission")
+        with self.assertRaises(run_agents.RunnerError):
+            self.verify()
+
+    def test_previous_lease_submission_does_not_complete_current_lease(self) -> None:
+        self.manifest["producer_lease_id"] = "old-lease"
+        self.write("reviews/pending/review-1.json", self.manifest)
+        self.publish()
+        with self.assertRaises(run_agents.RunnerError):
+            self.verify()
+
+    def test_published_submission_is_found_after_leaving_work_branch(self) -> None:
+        self.write("reviews/pending/review-1.json", self.manifest)
+        self.publish()
+        self.git("switch", "--detach", "HEAD~1")
+        self.assertEqual(self.verify(), "review-1")
+
+    def test_review_requires_published_report_for_current_reviewer_generation(self) -> None:
+        self.claim = {"review_id": "review-1", "generation": 2}
+        self.manifest.update({
+            "reviewer_agent_id": "reviewer-1", "review_lease_generation": 2,
+            "status": "reviewed", "phase": "awaiting-human",
+            "review_report_json_path": "reviews/reports/review-1/report.json",
+        })
+        self.write("reviews/mandatory/review-1.json", self.manifest)
+        self.publish()
+        with self.assertRaises(run_agents.RunnerError):
+            self.verify(stage="review", agent_id="reviewer-1")
+        self.write("reviews/reports/review-1/report.json", {
+            "review_id": "review-1", "reviewer_agent_id": "reviewer-1", "verdict": "needs-human",
+        })
+        self.publish()
+        self.assertEqual(self.verify(stage="review", agent_id="reviewer-1"), "review-1")
+        self.claim["generation"] = 3
+        with self.assertRaises(run_agents.RunnerError):
+            self.verify(stage="review", agent_id="reviewer-1")
 
 
 if __name__ == "__main__":

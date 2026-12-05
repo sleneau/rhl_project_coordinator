@@ -664,6 +664,75 @@ def return_to_coordination_branch(root: Path, config: dict[str, Any]) -> None:
         raise RunnerError(switched.stderr.strip() or f"Unable to return to coordination branch {branch}")
 
 
+def verify_submission(
+    *, root: Path, config: dict[str, Any], claim: dict[str, Any], stage: str, agent_id: str,
+) -> str:
+    """Require evidence published by the protocol, not a successful CLI exit."""
+
+    def git_output(*arguments: str) -> str:
+        result = subprocess.run(
+            ["git", *arguments], cwd=root, text=True, capture_output=True, timeout=180,
+        )
+        if result.returncode:
+            raise RunnerError(
+                "Cannot verify published submission: " + (result.stderr.strip() or result.stdout.strip())
+            )
+        return result.stdout
+
+    remote = str(config.get("remote", "origin"))
+    branch = str(config.get("coordination_branch", "main"))
+    remote_ref = f"refs/remotes/{remote}/{branch}"
+    git_output("fetch", "--no-tags", remote, f"refs/heads/{branch}:{remote_ref}")
+    revision = git_output("rev-parse", remote_ref).strip()
+    paths = git_output("ls-tree", "-r", "--name-only", "-z", revision, "--", "reviews").split("\0")
+
+    def record(path: str) -> dict[str, Any]:
+        try:
+            value = json.loads(git_output("show", f"{revision}:{path}"))
+        except json.JSONDecodeError as exc:
+            raise RunnerError(f"Invalid published submission record: {path}") from exc
+        if not isinstance(value, dict):
+            raise RunnerError(f"Invalid published submission record: {path}")
+        return value
+
+    for path in paths:
+        parts = Path(path).parts
+        if len(parts) != 3 or parts[:2] not in {
+            ("reviews", "pending"), ("reviews", "mandatory"), ("reviews", "resolved"),
+        } or not path.endswith(".json"):
+            continue
+        review = record(path)
+        if stage == "producer":
+            if (
+                review.get("item_id") == claim["item_id"]
+                and review.get("producer_lease_id") == claim["lease_id"]
+                and review.get("producer_agent_id") == agent_id
+                and review.get("coordination_candidate_commit")
+            ):
+                return str(review["review_id"])
+        elif (
+            review.get("review_id") == claim["review_id"]
+            and review.get("reviewer_agent_id") == agent_id
+            and review.get("review_lease_generation") == claim["generation"]
+            and review.get("status") in {"reviewed", "processed", "failed"}
+        ):
+            report_path = f"reviews/reports/{claim['review_id']}/report.json"
+            if review.get("review_report_json_path") != report_path or report_path not in paths:
+                continue
+            report = record(report_path)
+            if (
+                report.get("review_id") == claim["review_id"]
+                and report.get("reviewer_agent_id") == agent_id
+                and report.get("verdict") in {"approve", "reject", "needs-human"}
+            ):
+                return str(review["review_id"])
+    raise RunnerError(
+        "Agent exited without a published "
+        + ("producer submission for this lease" if stage == "producer" else "review report for this claim")
+        + "; work is incomplete."
+    )
+
+
 def execute_agent(
     *, args: argparse.Namespace, root: Path, tools_dir: Path, code_dir: Path,
     candidate: dict[str, Any], runtime: dict[str, str], agent_id: str,
@@ -687,6 +756,7 @@ def execute_agent(
     code = 1
     skipped = False
     failure_reason: str | None = None
+    agent_text = ""
     agent_output_chunks: list[str] = []
     try:
         claim = claim_candidate(candidate, tools_dir=tools_dir, root=root, agent_id=agent_id, runtime=runtime)
@@ -772,6 +842,15 @@ def execute_agent(
                 code = code or 1
         if not agent_text:
             agent_text = "".join(agent_output_chunks)
+        if code == 0:
+            try:
+                review_id = verify_submission(
+                    root=root, config=config, claim=claim, stage=stage, agent_id=agent_id,
+                )
+                recorder.emit(f"{iso_timestamp()} | SUBMISSION VERIFIED | review={review_id}")
+            except (RunnerError, OSError, subprocess.TimeoutExpired) as exc:
+                failure_reason = str(exc)
+                code = 1
         summary = recent_summary(agent_text)
         if code == 0:
             accomplishment = {
