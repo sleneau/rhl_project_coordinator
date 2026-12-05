@@ -1,0 +1,6 @@
+todo.md merge=union
+prerequisites.json merge=prompt-factory-generated
+prompt-dir/repo-status.md merge=prompt-factory-generated
+graph-database.json merge=prompt-factory-generated
+technology-decisions.json merge=prompt-factory-generated
+design-decisions.json merge=prompt-factory-generated

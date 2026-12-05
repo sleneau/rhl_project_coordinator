@@ -1,0 +1,16 @@
+{
+  "actor_id": "prompt-ingestion-tool",
+  "created_at": "2026-12-05T16:39:30.782911Z",
+  "details": {
+    "prompt_path": "prompt-dir/prompts/level-1/rhl_project_design_v0.1.md",
+    "prompt_type": "level-1",
+    "version": 1,
+    "wbs": "1"
+  },
+  "environment_snapshot_id": "env-12fa99f5af58cbf9d48afe19a705d54a05306de95099c055fe21ef94968b5245",
+  "event_id": "event-20261205T163930.782911Z-55c7039f-ce97-4af5-83d1-49d09b4785c5",
+  "event_type": "prompt-ingested",
+  "item_id": "95d039a9-fe87-47b4-a23d-9fc0429e10ba",
+  "review_id": null,
+  "schema_version": 1
+}

@@ -1,0 +1,11 @@
+{
+  "coordination_branch": "main",
+  "lock_ttl_seconds": 21600,
+  "prompt_dir": "prompt-dir",
+  "remote": "origin",
+  "review_policy": {
+    "minimum_capability_tier": "high",
+    "producer_must_differ": true
+  },
+  "schema_version": 1
+}

@@ -7,3 +7,4 @@ dist/
 /processing_records/
 /STOP_AGENT_LOOP
 
+/.prompt-factory.local.json

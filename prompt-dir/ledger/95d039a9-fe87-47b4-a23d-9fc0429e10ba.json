@@ -1,0 +1,15 @@
+{
+  "body_sha256": "c0f512ce7ef4dd59769ada33924ea7cb6bd0fd33c1b3ffc7e377d0c49cfefb76",
+  "environment_snapshot_id": "env-12fa99f5af58cbf9d48afe19a705d54a05306de95099c055fe21ef94968b5245",
+  "ingested_at": "2026-12-05T16:39:30.765951Z",
+  "parent_prompt_id": null,
+  "prompt_id": "95d039a9-fe87-47b4-a23d-9fc0429e10ba",
+  "prompt_path": "prompt-dir/prompts/level-1/rhl_project_design_v0.1.md",
+  "prompt_type": "level-1",
+  "schema_version": 1,
+  "source_body_sha256": "c0f512ce7ef4dd59769ada33924ea7cb6bd0fd33c1b3ffc7e377d0c49cfefb76",
+  "source_key": "rhl_project_design_v0.1.md",
+  "status": "unprocessed",
+  "version": 1,
+  "wbs": "1"
+}

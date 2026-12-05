@@ -1,0 +1,11 @@
+{
+  "repositories": {
+    "primary": {
+      "clone_url": "git@github.com:sleneau/rhl_project.git",
+      "code_directory": "code",
+      "default_branch": "main",
+      "repository_id": "primary"
+    }
+  },
+  "schema_version": 1
+}
