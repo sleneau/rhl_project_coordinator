@@ -1,0 +1,17 @@
+{
+  "case_id": "investigation-b77ede3d-8d61-425f-b832-41689dc2ccf5",
+  "created_at": "2026-12-05T20:11:07.447462Z",
+  "environment_snapshot_id": "env-65bfec4a714afe00efd786792f96319c31869f02dcbf94fc992f595fe6b95338",
+  "failure_records": [
+    "prompt-dir/failure-ledger/95d039a9-fe87-47b4-a23d-9fc0429e10ba-g000001.json"
+  ],
+  "human_id": "scott",
+  "instructions": null,
+  "investigation_agent_id": "investigator-codex",
+  "item_id": "95d039a9-fe87-47b4-a23d-9fc0429e10ba",
+  "item_path": "prompt-dir/prompts/level-1/rhl_project_design_v0.1.md",
+  "item_type": "prompt",
+  "resolution": "retry",
+  "schema_version": 1,
+  "summary": "Since codex had already implemented a fix, we concluded that the process could be retried without any revisions."
+}

@@ -1,0 +1,15 @@
+{
+  "actor_id": "investigator-codex",
+  "created_at": "2026-12-05T20:11:07.447462Z",
+  "details": {
+    "case_id": "investigation-b77ede3d-8d61-425f-b832-41689dc2ccf5",
+    "human_id": "scott",
+    "resolution": "retry"
+  },
+  "environment_snapshot_id": null,
+  "event_id": "event-20261205T201107.447462Z-85693ad9-af4b-4ca9-b5a6-9d97ace85a05",
+  "event_type": "investigation-resolved",
+  "item_id": "95d039a9-fe87-47b4-a23d-9fc0429e10ba",
+  "review_id": null,
+  "schema_version": 1
+}
