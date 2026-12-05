@@ -506,7 +506,10 @@ def invocation_command(
     executable = shutil_which("codex")
     if not executable:
         raise RunnerError("Codex CLI was not found on PATH")
-    command = [executable, "exec", "--ephemeral", "--cd", str(root), "--sandbox", "workspace-write", "--approve-for-me"]
+    # --approve-for-me already selects Codex's workspace-write sandbox. Passing
+    # --sandbox alongside it is rejected as mutually exclusive by current CLI
+    # versions.
+    command = [executable, "exec", "--ephemeral", "--cd", str(root), "--approve-for-me"]
     if code_dir.is_dir() and code_dir != root:
         command += ["--add-dir", str(code_dir)]
     environment = dict(os.environ)
