@@ -1,0 +1,15 @@
+{
+  "body_sha256": "f083b9a1cd71c7d14cd46f8a28511320683c503ab95cdf763c8170ca4935c746",
+  "environment_snapshot_id": "env-04b755ed7ee5780b0070f24f33565466e10170fa65b393152972ca6420f71fad",
+  "ingested_at": "2026-12-05T22:07:12.598042Z",
+  "parent_prompt_id": "95d039a9-fe87-47b4-a23d-9fc0429e10ba",
+  "prompt_id": "4ed7dc45-2c0a-4cb3-a68d-4eb7e47fc951",
+  "prompt_path": "prompt-dir/prompts/level-2/rhl-platform-and-admin.md",
+  "prompt_type": "level-2",
+  "schema_version": 1,
+  "source_body_sha256": "f083b9a1cd71c7d14cd46f8a28511320683c503ab95cdf763c8170ca4935c746",
+  "source_key": "rhl-platform-and-admin.md",
+  "status": "unprocessed",
+  "version": 1,
+  "wbs": "1.1"
+}

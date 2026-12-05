@@ -1,0 +1,15 @@
+{
+  "body_sha256": "743d4d6536eb05f3efb3998a1148cdfccc8bdc0be71cde62e365814431646c48",
+  "environment_snapshot_id": "env-5e0d020b4cf7ae6269a9e9a44c87f1f07c733217131e16609e7c33feef3b1487",
+  "ingested_at": "2026-12-05T22:07:12.887320Z",
+  "parent_prompt_id": "95d039a9-fe87-47b4-a23d-9fc0429e10ba",
+  "prompt_id": "568c02ed-60ad-4512-bd9f-e7a2ee5f34f5",
+  "prompt_path": "prompt-dir/prompts/level-2/rhl-about-and-videos.md",
+  "prompt_type": "level-2",
+  "schema_version": 1,
+  "source_body_sha256": "743d4d6536eb05f3efb3998a1148cdfccc8bdc0be71cde62e365814431646c48",
+  "source_key": "rhl-about-and-videos.md",
+  "status": "unprocessed",
+  "version": 1,
+  "wbs": "1.4"
+}

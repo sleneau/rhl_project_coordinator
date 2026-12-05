@@ -1,0 +1,16 @@
+{
+  "actor_id": "prompt-ingestion-tool",
+  "created_at": "2026-12-05T22:07:14.059258Z",
+  "details": {
+    "prompt_path": "prompt-dir/prompts/level-2/future-implementations.md",
+    "prompt_type": "level-2",
+    "version": 1,
+    "wbs": "1.16"
+  },
+  "environment_snapshot_id": "env-62a29583aba1abef87fe4c4f09fb256075a88765cd1493e732fc4e8c516635cb",
+  "event_id": "event-20261205T220714.059258Z-798a7b4c-b4a2-4310-bbd4-f895f06db613",
+  "event_type": "prompt-ingested",
+  "item_id": "b2964b47-d0f0-4b48-8bcb-2f15ce4c9902",
+  "review_id": null,
+  "schema_version": 1
+}

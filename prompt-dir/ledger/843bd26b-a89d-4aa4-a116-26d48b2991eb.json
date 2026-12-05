@@ -1,0 +1,15 @@
+{
+  "body_sha256": "1d4eaad42ff099e1d823c8686771ff0e4e262ae07d0182b3518456c3bdf4fcb6",
+  "environment_snapshot_id": "env-3ba2a3137e97642dd2d6f77437fc6ea2da2dac4d5f556bef5d15939b6acb20e7",
+  "ingested_at": "2026-12-05T22:07:13.752209Z",
+  "parent_prompt_id": "95d039a9-fe87-47b4-a23d-9fc0429e10ba",
+  "prompt_id": "843bd26b-a89d-4aa4-a116-26d48b2991eb",
+  "prompt_path": "prompt-dir/prompts/level-2/rhl-persistent-music-player.md",
+  "prompt_type": "level-2",
+  "schema_version": 1,
+  "source_body_sha256": "1d4eaad42ff099e1d823c8686771ff0e4e262ae07d0182b3518456c3bdf4fcb6",
+  "source_key": "rhl-persistent-music-player.md",
+  "status": "unprocessed",
+  "version": 1,
+  "wbs": "1.13"
+}

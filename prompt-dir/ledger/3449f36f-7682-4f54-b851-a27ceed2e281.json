@@ -1,0 +1,15 @@
+{
+  "body_sha256": "7dd3174f920a189ce83a801cfaabb72d7119595d5f0e26a4106881309c403b43",
+  "environment_snapshot_id": "env-2793da650acedce34324e511b2623f87b5ae336d18ee22c67413a2ad3579e6f0",
+  "ingested_at": "2026-12-05T22:07:13.270836Z",
+  "parent_prompt_id": "95d039a9-fe87-47b4-a23d-9fc0429e10ba",
+  "prompt_id": "3449f36f-7682-4f54-b851-a27ceed2e281",
+  "prompt_path": "prompt-dir/prompts/level-2/rhl-public-press-kits.md",
+  "prompt_type": "level-2",
+  "schema_version": 1,
+  "source_body_sha256": "7dd3174f920a189ce83a801cfaabb72d7119595d5f0e26a4106881309c403b43",
+  "source_key": "rhl-public-press-kits.md",
+  "status": "unprocessed",
+  "version": 1,
+  "wbs": "1.8"
+}

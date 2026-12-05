@@ -1,0 +1,10 @@
+{
+  "agent_id": "runner-e3eaf0b4-03fa-4899-8648-fe087602c2f4",
+  "created_at": "2026-12-05T22:07:12.367765Z",
+  "decision_id": "rhl-architecture-access-boundaries",
+  "explanation": "Source section 2 requires signed advance-kit links checked against press_keys.json, including expiry and a revocable non-expiring default key, while contracts and sensitive riders remain admin-only. Preserve the requested 6-8 hexadecimal IDs as collision-checked identifiers, and add cryptographic signing over the kit/key/expiry binding. Private media and package downloads must enforce the same audience; no private public-bucket copies. Authenticated admin mutations and five-minute emailed contract access require server-side authorization.",
+  "id": "rhl-architecture-access-boundaries",
+  "kind": "design",
+  "rule": "Treat navigation visibility, publication eligibility, press authorization and administrator authorization as distinct controls. A short press-key ID alone is never a sufficient bearer credential.",
+  "schema_version": 1
+}

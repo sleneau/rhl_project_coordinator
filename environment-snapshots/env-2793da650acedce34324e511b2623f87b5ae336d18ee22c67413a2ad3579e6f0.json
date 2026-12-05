@@ -1,0 +1,21 @@
+{
+  "architecture": "arm64",
+  "captured_at": "2026-12-05T22:07:13.271812Z",
+  "container": {
+    "docker": false,
+    "kubernetes": false
+  },
+  "coordination_commit": null,
+  "git": "git version 2.54.0 (Apple Git-157)",
+  "hostname": "Scotts-M1---2026.local",
+  "locale": "C.UTF-8",
+  "machine_id": "a7ec7310-a388-4d52-ac9b-e151d0bd2afc",
+  "operating_system": "Darwin",
+  "os_release": "25.6.0",
+  "phase": "prompt-ingestion",
+  "prompt_factory": "0.2.0",
+  "python": "3.13.0",
+  "schema_version": 1,
+  "snapshot_id": "env-2793da650acedce34324e511b2623f87b5ae336d18ee22c67413a2ad3579e6f0",
+  "timezone": "PST"
+}

@@ -1,0 +1,15 @@
+{
+  "body_sha256": "8c713fa74ca24195244977e357e6531f118b10d9f7c73fad36d419996e9e2fa6",
+  "environment_snapshot_id": "env-18925602ecf6cbeb8abb2d41e264ca76d09bd2240898435f5e29a399eaace277",
+  "ingested_at": "2026-12-05T22:07:12.983157Z",
+  "parent_prompt_id": "95d039a9-fe87-47b4-a23d-9fc0429e10ba",
+  "prompt_id": "df420d7f-f6f0-4bde-8e23-edfe40509872",
+  "prompt_path": "prompt-dir/prompts/level-2/rhl-music-data-and-editor.md",
+  "prompt_type": "level-2",
+  "schema_version": 1,
+  "source_body_sha256": "8c713fa74ca24195244977e357e6531f118b10d9f7c73fad36d419996e9e2fa6",
+  "source_key": "rhl-music-data-and-editor.md",
+  "status": "unprocessed",
+  "version": 1,
+  "wbs": "1.5"
+}

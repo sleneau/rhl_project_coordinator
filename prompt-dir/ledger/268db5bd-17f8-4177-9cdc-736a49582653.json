@@ -1,0 +1,15 @@
+{
+  "body_sha256": "d1678a6974a87caba80473684052e2e2266ec31a2c8567631a24119ffd9a4566",
+  "environment_snapshot_id": "env-982e9c253d8e7dc006d2f0d0326d743718fe1be6797dc99e25753515344bc04f",
+  "ingested_at": "2026-12-05T22:07:13.080755Z",
+  "parent_prompt_id": "95d039a9-fe87-47b4-a23d-9fc0429e10ba",
+  "prompt_id": "268db5bd-17f8-4177-9cdc-736a49582653",
+  "prompt_path": "prompt-dir/prompts/level-2/rhl-public-music-catalog.md",
+  "prompt_type": "level-2",
+  "schema_version": 1,
+  "source_body_sha256": "d1678a6974a87caba80473684052e2e2266ec31a2c8567631a24119ffd9a4566",
+  "source_key": "rhl-public-music-catalog.md",
+  "status": "unprocessed",
+  "version": 1,
+  "wbs": "1.6"
+}

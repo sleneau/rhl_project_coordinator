@@ -1,0 +1,16 @@
+{
+  "actor_id": "prompt-ingestion-tool",
+  "created_at": "2026-12-05T22:07:12.905580Z",
+  "details": {
+    "prompt_path": "prompt-dir/prompts/level-2/rhl-about-and-videos.md",
+    "prompt_type": "level-2",
+    "version": 1,
+    "wbs": "1.4"
+  },
+  "environment_snapshot_id": "env-5e0d020b4cf7ae6269a9e9a44c87f1f07c733217131e16609e7c33feef3b1487",
+  "event_id": "event-20261205T220712.905580Z-405ff03c-cd04-447f-bcf9-ba1b4d456251",
+  "event_type": "prompt-ingested",
+  "item_id": "568c02ed-60ad-4512-bd9f-e7a2ee5f34f5",
+  "review_id": null,
+  "schema_version": 1
+}

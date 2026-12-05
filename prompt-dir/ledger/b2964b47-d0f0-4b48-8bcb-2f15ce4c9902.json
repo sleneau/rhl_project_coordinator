@@ -1,0 +1,15 @@
+{
+  "body_sha256": "38f1081e9aec8d32fefb5dbbec46545700a826ccc30c8c2fd44f47d71d919222",
+  "environment_snapshot_id": "env-62a29583aba1abef87fe4c4f09fb256075a88765cd1493e732fc4e8c516635cb",
+  "ingested_at": "2026-12-05T22:07:14.041026Z",
+  "parent_prompt_id": "95d039a9-fe87-47b4-a23d-9fc0429e10ba",
+  "prompt_id": "b2964b47-d0f0-4b48-8bcb-2f15ce4c9902",
+  "prompt_path": "prompt-dir/prompts/level-2/future-implementations.md",
+  "prompt_type": "level-2",
+  "schema_version": 1,
+  "source_body_sha256": "38f1081e9aec8d32fefb5dbbec46545700a826ccc30c8c2fd44f47d71d919222",
+  "source_key": "future-implementations.md",
+  "status": "unprocessed",
+  "version": 1,
+  "wbs": "1.16"
+}

@@ -1,0 +1,16 @@
+{
+  "actor_id": "prompt-ingestion-tool",
+  "created_at": "2026-12-05T22:07:13.098649Z",
+  "details": {
+    "prompt_path": "prompt-dir/prompts/level-2/rhl-public-music-catalog.md",
+    "prompt_type": "level-2",
+    "version": 1,
+    "wbs": "1.6"
+  },
+  "environment_snapshot_id": "env-982e9c253d8e7dc006d2f0d0326d743718fe1be6797dc99e25753515344bc04f",
+  "event_id": "event-20261205T220713.098649Z-4b8ef79d-47cb-49fb-a0f0-5e6c8e7f6750",
+  "event_type": "prompt-ingested",
+  "item_id": "268db5bd-17f8-4177-9cdc-736a49582653",
+  "review_id": null,
+  "schema_version": 1
+}

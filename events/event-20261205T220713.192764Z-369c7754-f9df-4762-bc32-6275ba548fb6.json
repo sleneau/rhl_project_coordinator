@@ -1,0 +1,16 @@
+{
+  "actor_id": "prompt-ingestion-tool",
+  "created_at": "2026-12-05T22:07:13.192764Z",
+  "details": {
+    "prompt_path": "prompt-dir/prompts/level-2/rhl-events-and-calendar.md",
+    "prompt_type": "level-2",
+    "version": 1,
+    "wbs": "1.7"
+  },
+  "environment_snapshot_id": "env-c73c0c7222f8c98eda14f8cc5b1860d6efccd1936139a13a8b382957c7c9ad03",
+  "event_id": "event-20261205T220713.192764Z-369c7754-f9df-4762-bc32-6275ba548fb6",
+  "event_type": "prompt-ingested",
+  "item_id": "73af7edc-b326-4d12-8ef1-b53c25689e4b",
+  "review_id": null,
+  "schema_version": 1
+}

@@ -1,1 +1,42 @@
-[]
+[
+  {
+    "agent_id": "runner-e3eaf0b4-03fa-4899-8648-fe087602c2f4",
+    "created_at": "2026-12-05T22:07:12.367765Z",
+    "decision_id": "rhl-architecture-access-boundaries",
+    "explanation": "Source section 2 requires signed advance-kit links checked against press_keys.json, including expiry and a revocable non-expiring default key, while contracts and sensitive riders remain admin-only. Preserve the requested 6-8 hexadecimal IDs as collision-checked identifiers, and add cryptographic signing over the kit/key/expiry binding. Private media and package downloads must enforce the same audience; no private public-bucket copies. Authenticated admin mutations and five-minute emailed contract access require server-side authorization.",
+    "id": "rhl-architecture-access-boundaries",
+    "kind": "design",
+    "rule": "Treat navigation visibility, publication eligibility, press authorization and administrator authorization as distinct controls. A short press-key ID alone is never a sufficient bearer credential.",
+    "schema_version": 1
+  },
+  {
+    "agent_id": "runner-e3eaf0b4-03fa-4899-8648-fe087602c2f4",
+    "created_at": "2026-12-05T22:07:12.292076Z",
+    "decision_id": "rhl-architecture-domain-boundaries",
+    "explanation": "Source sections 1-3 and 12 require per-page editors and private file storage. Shared boundaries cover validation, reference integrity, collision-checked IDs, ordered lists, conditional writes, revision conflicts and publication events. Public search, players and EPKs consume filtered domain views. Whole-file writes must prevent lost updates; multi-document edits must be recoverable without publishing partial data.",
+    "id": "rhl-architecture-domain-boundaries",
+    "kind": "design",
+    "rule": "Keep domain-owned private source documents behind a shared repository interface; expose audience-filtered projections and authorized media capabilities rather than raw private documents.",
+    "schema_version": 1
+  },
+  {
+    "agent_id": "runner-e3eaf0b4-03fa-4899-8648-fe087602c2f4",
+    "created_at": "2026-12-05T22:07:12.443877Z",
+    "decision_id": "rhl-architecture-release-boundaries",
+    "explanation": "Source sections 6-12 prioritize store before later community, membership, messaging and installable-app features. Explicit initially-hidden schema fields and their underlying functionality are deferred. Core includes admin login, announcement editing needed by advance press, inactive analytics extension contracts and existing support links; member login, active analytics and uncommissioned album themes are not activated.",
+    "id": "rhl-architecture-release-boundaries",
+    "kind": "design",
+    "rule": "Keep core v0.0.1, vendor-adapted store v0.0.2 and explicitly later capabilities separate; deferred prompts must not generate active implementation tasks before their activation conditions are met.",
+    "schema_version": 1
+  },
+  {
+    "agent_id": "runner-e3eaf0b4-03fa-4899-8648-fe087602c2f4",
+    "created_at": "2026-12-05T22:07:12.519832Z",
+    "decision_id": "rhl-architecture-source-ambiguities",
+    "explanation": "UUID versus short hexadecimal catalog IDs, normalized catalog versus legacy song-file records, missing field activation flags, conflicting media prefixes, ambiguous press table wording, sensitive rider classification and the truncated policy/migration text require explicit resolution in affected features. Unrelated, unambiguous requirements can proceed. These questions do not authorize a database, broader access or automatic future features.",
+    "id": "rhl-architecture-source-ambiguities",
+    "kind": "design",
+    "rule": "Preserve the root prompt as product authority and record unresolved schema/access conflicts before decomposition; do not silently select conflicting product policies.",
+    "schema_version": 1
+  }
+]

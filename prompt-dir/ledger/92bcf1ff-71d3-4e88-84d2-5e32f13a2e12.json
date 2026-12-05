@@ -1,0 +1,15 @@
+{
+  "body_sha256": "0684ded5dffd95e4623507435883192c624b72288ae8fe7f95e329816ae47ebc",
+  "environment_snapshot_id": "env-3218ed4f6dd42114a61c032fd03dfc75faaa8afc307b930527a7a5050a298432",
+  "ingested_at": "2026-12-05T22:07:13.656334Z",
+  "parent_prompt_id": "95d039a9-fe87-47b4-a23d-9fc0429e10ba",
+  "prompt_id": "92bcf1ff-71d3-4e88-84d2-5e32f13a2e12",
+  "prompt_path": "prompt-dir/prompts/level-2/rhl-public-search.md",
+  "prompt_type": "level-2",
+  "schema_version": 1,
+  "source_body_sha256": "0684ded5dffd95e4623507435883192c624b72288ae8fe7f95e329816ae47ebc",
+  "source_key": "rhl-public-search.md",
+  "status": "unprocessed",
+  "version": 1,
+  "wbs": "1.12"
+}

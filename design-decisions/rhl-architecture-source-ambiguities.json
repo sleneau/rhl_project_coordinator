@@ -1,0 +1,10 @@
+{
+  "agent_id": "runner-e3eaf0b4-03fa-4899-8648-fe087602c2f4",
+  "created_at": "2026-12-05T22:07:12.519832Z",
+  "decision_id": "rhl-architecture-source-ambiguities",
+  "explanation": "UUID versus short hexadecimal catalog IDs, normalized catalog versus legacy song-file records, missing field activation flags, conflicting media prefixes, ambiguous press table wording, sensitive rider classification and the truncated policy/migration text require explicit resolution in affected features. Unrelated, unambiguous requirements can proceed. These questions do not authorize a database, broader access or automatic future features.",
+  "id": "rhl-architecture-source-ambiguities",
+  "kind": "design",
+  "rule": "Preserve the root prompt as product authority and record unresolved schema/access conflicts before decomposition; do not silently select conflicting product policies.",
+  "schema_version": 1
+}

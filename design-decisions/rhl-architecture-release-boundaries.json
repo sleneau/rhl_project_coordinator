@@ -1,0 +1,10 @@
+{
+  "agent_id": "runner-e3eaf0b4-03fa-4899-8648-fe087602c2f4",
+  "created_at": "2026-12-05T22:07:12.443877Z",
+  "decision_id": "rhl-architecture-release-boundaries",
+  "explanation": "Source sections 6-12 prioritize store before later community, membership, messaging and installable-app features. Explicit initially-hidden schema fields and their underlying functionality are deferred. Core includes admin login, announcement editing needed by advance press, inactive analytics extension contracts and existing support links; member login, active analytics and uncommissioned album themes are not activated.",
+  "id": "rhl-architecture-release-boundaries",
+  "kind": "design",
+  "rule": "Keep core v0.0.1, vendor-adapted store v0.0.2 and explicitly later capabilities separate; deferred prompts must not generate active implementation tasks before their activation conditions are met.",
+  "schema_version": 1
+}

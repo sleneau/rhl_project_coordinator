@@ -1,0 +1,10 @@
+{
+  "agent_id": "runner-e3eaf0b4-03fa-4899-8648-fe087602c2f4",
+  "created_at": "2026-12-05T22:07:12.214518Z",
+  "decision_id": "rhl-architecture-file-platform",
+  "explanation": "The source explicitly proposes this deployment and forbids converting content documents into database tables without an explicit migration request. JSON is chosen from the permitted JSON/YAML alternatives. Hosting integration, identity and email providers remain configurable and unselected. The schema migration artifact must be available but inert until separately authorized; this decision does not select a target database.",
+  "id": "rhl-architecture-file-platform",
+  "kind": "technology",
+  "rule": "For root prompt 95d039a9-fe87-47b4-a23d-9fc0429e10ba v1, plan provisionally for Flask on AWS Lambda, separate private/public S3 storage, and private JSON content/options documents; introduce no database.",
+  "schema_version": 1
+}

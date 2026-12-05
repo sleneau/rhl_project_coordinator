@@ -1,0 +1,16 @@
+{
+  "actor_id": "prompt-ingestion-tool",
+  "created_at": "2026-12-05T22:07:13.578101Z",
+  "details": {
+    "prompt_path": "prompt-dir/prompts/level-2/rhl-contact-announcements-and-signup.md",
+    "prompt_type": "level-2",
+    "version": 1,
+    "wbs": "1.11"
+  },
+  "environment_snapshot_id": "env-dbe3052653059a396368aa8c76f25e4050d9551388ecf9f8849e8d5e88a1bbde",
+  "event_id": "event-20261205T220713.578101Z-d855b583-ba5b-4b25-bc19-0ae957a1fc6b",
+  "event_type": "prompt-ingested",
+  "item_id": "b7def587-bd7e-4457-9f29-3ff0cd5cb5a0",
+  "review_id": null,
+  "schema_version": 1
+}

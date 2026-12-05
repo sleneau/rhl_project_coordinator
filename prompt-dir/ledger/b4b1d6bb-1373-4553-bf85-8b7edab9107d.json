@@ -1,0 +1,15 @@
+{
+  "body_sha256": "8d84b7b462786ca7389ba63e51ffc4cf05c57d9e1cd3a70596a4518f58ea0da0",
+  "environment_snapshot_id": "env-f9009921582a3e4392e23a04fd858748ce93f6595daddae9859a55157514d03e",
+  "ingested_at": "2026-12-05T22:07:13.367659Z",
+  "parent_prompt_id": "95d039a9-fe87-47b4-a23d-9fc0429e10ba",
+  "prompt_id": "b4b1d6bb-1373-4553-bf85-8b7edab9107d",
+  "prompt_path": "prompt-dir/prompts/level-2/rhl-advance-press-kits.md",
+  "prompt_type": "level-2",
+  "schema_version": 1,
+  "source_body_sha256": "8d84b7b462786ca7389ba63e51ffc4cf05c57d9e1cd3a70596a4518f58ea0da0",
+  "source_key": "rhl-advance-press-kits.md",
+  "status": "unprocessed",
+  "version": 1,
+  "wbs": "1.9"
+}

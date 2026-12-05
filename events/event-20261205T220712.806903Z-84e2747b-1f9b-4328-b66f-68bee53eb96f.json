@@ -1,0 +1,16 @@
+{
+  "actor_id": "prompt-ingestion-tool",
+  "created_at": "2026-12-05T22:07:12.806903Z",
+  "details": {
+    "prompt_path": "prompt-dir/prompts/level-2/rhl-shell-options-and-themes.md",
+    "prompt_type": "level-2",
+    "version": 1,
+    "wbs": "1.3"
+  },
+  "environment_snapshot_id": "env-da85881f4bbc56ab60f184824df4d8007e90f182a5bfa8dca07476599664f849",
+  "event_id": "event-20261205T220712.806903Z-84e2747b-1f9b-4328-b66f-68bee53eb96f",
+  "event_type": "prompt-ingested",
+  "item_id": "433ae8e0-5aab-48a2-9c69-812205c6260b",
+  "review_id": null,
+  "schema_version": 1
+}

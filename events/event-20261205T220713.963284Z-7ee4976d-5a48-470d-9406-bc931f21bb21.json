@@ -1,0 +1,16 @@
+{
+  "actor_id": "prompt-ingestion-tool",
+  "created_at": "2026-12-05T22:07:13.963284Z",
+  "details": {
+    "prompt_path": "prompt-dir/prompts/level-2/rhl-accessibility-policies-and-extension-seams.md",
+    "prompt_type": "level-2",
+    "version": 1,
+    "wbs": "1.15"
+  },
+  "environment_snapshot_id": "env-1a7a6815f3faab6b220b27da214140e6464bcfd28b31c5532ff37fa6522df2db",
+  "event_id": "event-20261205T220713.963284Z-7ee4976d-5a48-470d-9406-bc931f21bb21",
+  "event_type": "prompt-ingested",
+  "item_id": "9ae64dcd-3728-4592-ab8c-903d67c31530",
+  "review_id": null,
+  "schema_version": 1
+}

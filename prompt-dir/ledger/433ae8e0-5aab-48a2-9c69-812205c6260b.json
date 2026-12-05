@@ -1,0 +1,15 @@
+{
+  "body_sha256": "c24fd5e91251890dfa8841860a24f6c1171a780f4cfb0544c95f38cc50b47586",
+  "environment_snapshot_id": "env-da85881f4bbc56ab60f184824df4d8007e90f182a5bfa8dca07476599664f849",
+  "ingested_at": "2026-12-05T22:07:12.788376Z",
+  "parent_prompt_id": "95d039a9-fe87-47b4-a23d-9fc0429e10ba",
+  "prompt_id": "433ae8e0-5aab-48a2-9c69-812205c6260b",
+  "prompt_path": "prompt-dir/prompts/level-2/rhl-shell-options-and-themes.md",
+  "prompt_type": "level-2",
+  "schema_version": 1,
+  "source_body_sha256": "c24fd5e91251890dfa8841860a24f6c1171a780f4cfb0544c95f38cc50b47586",
+  "source_key": "rhl-shell-options-and-themes.md",
+  "status": "unprocessed",
+  "version": 1,
+  "wbs": "1.3"
+}

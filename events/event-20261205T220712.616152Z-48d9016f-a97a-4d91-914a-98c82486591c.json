@@ -1,0 +1,16 @@
+{
+  "actor_id": "prompt-ingestion-tool",
+  "created_at": "2026-12-05T22:07:12.616152Z",
+  "details": {
+    "prompt_path": "prompt-dir/prompts/level-2/rhl-platform-and-admin.md",
+    "prompt_type": "level-2",
+    "version": 1,
+    "wbs": "1.1"
+  },
+  "environment_snapshot_id": "env-04b755ed7ee5780b0070f24f33565466e10170fa65b393152972ca6420f71fad",
+  "event_id": "event-20261205T220712.616152Z-48d9016f-a97a-4d91-914a-98c82486591c",
+  "event_type": "prompt-ingested",
+  "item_id": "4ed7dc45-2c0a-4cb3-a68d-4eb7e47fc951",
+  "review_id": null,
+  "schema_version": 1
+}

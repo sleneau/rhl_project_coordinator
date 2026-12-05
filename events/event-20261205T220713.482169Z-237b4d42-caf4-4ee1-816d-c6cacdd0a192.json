@@ -1,0 +1,16 @@
+{
+  "actor_id": "prompt-ingestion-tool",
+  "created_at": "2026-12-05T22:07:13.482169Z",
+  "details": {
+    "prompt_path": "prompt-dir/prompts/level-2/rhl-secure-documents-and-contacts.md",
+    "prompt_type": "level-2",
+    "version": 1,
+    "wbs": "1.10"
+  },
+  "environment_snapshot_id": "env-5b9a1da6dc6c42b26242eb3b378143f465bb5b7449f26dd08e84d44c284ec87b",
+  "event_id": "event-20261205T220713.482169Z-237b4d42-caf4-4ee1-816d-c6cacdd0a192",
+  "event_type": "prompt-ingested",
+  "item_id": "5c313b49-bf3e-4047-93e3-960f73d64743",
+  "review_id": null,
+  "schema_version": 1
+}

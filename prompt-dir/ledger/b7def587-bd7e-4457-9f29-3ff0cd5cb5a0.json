@@ -1,0 +1,15 @@
+{
+  "body_sha256": "479b091850b2afbf5b3f2e0644bf0ce2cf304aef2d0ee57f263b6be711123b68",
+  "environment_snapshot_id": "env-dbe3052653059a396368aa8c76f25e4050d9551388ecf9f8849e8d5e88a1bbde",
+  "ingested_at": "2026-12-05T22:07:13.560103Z",
+  "parent_prompt_id": "95d039a9-fe87-47b4-a23d-9fc0429e10ba",
+  "prompt_id": "b7def587-bd7e-4457-9f29-3ff0cd5cb5a0",
+  "prompt_path": "prompt-dir/prompts/level-2/rhl-contact-announcements-and-signup.md",
+  "prompt_type": "level-2",
+  "schema_version": 1,
+  "source_body_sha256": "479b091850b2afbf5b3f2e0644bf0ce2cf304aef2d0ee57f263b6be711123b68",
+  "source_key": "rhl-contact-announcements-and-signup.md",
+  "status": "unprocessed",
+  "version": 1,
+  "wbs": "1.11"
+}

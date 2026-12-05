@@ -1,0 +1,16 @@
+{
+  "actor_id": "prompt-ingestion-tool",
+  "created_at": "2026-12-05T22:07:13.770711Z",
+  "details": {
+    "prompt_path": "prompt-dir/prompts/level-2/rhl-persistent-music-player.md",
+    "prompt_type": "level-2",
+    "version": 1,
+    "wbs": "1.13"
+  },
+  "environment_snapshot_id": "env-3ba2a3137e97642dd2d6f77437fc6ea2da2dac4d5f556bef5d15939b6acb20e7",
+  "event_id": "event-20261205T220713.770711Z-db923d6d-bae5-4947-9ad6-41c98e65a582",
+  "event_type": "prompt-ingested",
+  "item_id": "843bd26b-a89d-4aa4-a116-26d48b2991eb",
+  "review_id": null,
+  "schema_version": 1
+}

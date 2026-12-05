@@ -1,0 +1,15 @@
+{
+  "body_sha256": "9fe5235b3cc2b76987c4e4b4305bad10a45a2b0da58d65f3ffec18020b26489e",
+  "environment_snapshot_id": "env-ca768f53be4f8d92b6c51c880294977bc500579d50d5b78a11fc54f642d04b92",
+  "ingested_at": "2026-12-05T22:09:43.578368Z",
+  "parent_prompt_id": "95d039a9-fe87-47b4-a23d-9fc0429e10ba",
+  "prompt_id": "9ae64dcd-3728-4592-ab8c-903d67c31530",
+  "prompt_path": "prompt-dir/prompts/level-2/rhl-accessibility-policies-and-extension-seams.md",
+  "prompt_type": "level-2",
+  "schema_version": 1,
+  "source_body_sha256": "f39a2a5c3dd0680b03ee356884a1fe89b6cbb40657093ae6745b1f218be0ae8b",
+  "source_key": "rhl-accessibility-policies-and-extension-seams.md",
+  "status": "unprocessed",
+  "version": 2,
+  "wbs": "1.15"
+}

@@ -1,0 +1,15 @@
+{
+  "body_sha256": "43033dfde4ec8d27a559002263cba66f9f006eed099e3231a4c98c87d1efd6d0",
+  "environment_snapshot_id": "env-5b9a1da6dc6c42b26242eb3b378143f465bb5b7449f26dd08e84d44c284ec87b",
+  "ingested_at": "2026-12-05T22:07:13.463967Z",
+  "parent_prompt_id": "95d039a9-fe87-47b4-a23d-9fc0429e10ba",
+  "prompt_id": "5c313b49-bf3e-4047-93e3-960f73d64743",
+  "prompt_path": "prompt-dir/prompts/level-2/rhl-secure-documents-and-contacts.md",
+  "prompt_type": "level-2",
+  "schema_version": 1,
+  "source_body_sha256": "43033dfde4ec8d27a559002263cba66f9f006eed099e3231a4c98c87d1efd6d0",
+  "source_key": "rhl-secure-documents-and-contacts.md",
+  "status": "unprocessed",
+  "version": 1,
+  "wbs": "1.10"
+}

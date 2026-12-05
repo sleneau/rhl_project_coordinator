@@ -1,0 +1,16 @@
+{
+  "actor_id": "prompt-ingestion-tool",
+  "created_at": "2026-12-05T22:07:13.002033Z",
+  "details": {
+    "prompt_path": "prompt-dir/prompts/level-2/rhl-music-data-and-editor.md",
+    "prompt_type": "level-2",
+    "version": 1,
+    "wbs": "1.5"
+  },
+  "environment_snapshot_id": "env-18925602ecf6cbeb8abb2d41e264ca76d09bd2240898435f5e29a399eaace277",
+  "event_id": "event-20261205T220713.002033Z-0f56cc1c-691f-42a5-8085-c7a8614c3da1",
+  "event_type": "prompt-ingested",
+  "item_id": "df420d7f-f6f0-4bde-8e23-edfe40509872",
+  "review_id": null,
+  "schema_version": 1
+}
