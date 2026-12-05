@@ -1,0 +1,14 @@
+{
+  "actor_id": "runner-a7507400-ed96-494e-8e35-b4e8ed24ced1",
+  "created_at": "2026-12-05T21:45:42.163804Z",
+  "details": {
+    "lease_id": "58724238-ad33-466b-9c19-ce41d0c18ba0",
+    "summary": "Operator recovery: producer exited with a generic outline and confirmation request, without creating architecture artifacts or submitting work. The runner then stopped; its success message was based only on exit status. Runner now verifies published submissions before success."
+  },
+  "environment_snapshot_id": "env-01de2690f38b8537ae2981ddea74f0f30032ab32790fad1eae70ee383d8f13ec",
+  "event_id": "event-20261205T214542.163804Z-e311bcb0-9169-4880-9795-1dced5ee7c28",
+  "event_type": "producer-failed",
+  "item_id": "95d039a9-fe87-47b4-a23d-9fc0429e10ba",
+  "review_id": null,
+  "schema_version": 1
+}

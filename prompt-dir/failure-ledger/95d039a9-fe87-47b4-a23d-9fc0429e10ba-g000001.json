@@ -1,14 +1,14 @@
 {
-  "agent_id": "runner-7145f004-7cfd-4609-bfed-aab4a17a730b",
-  "base_commit": "0da608d9964687bb72bb6dfdc24f117f84e5923d",
-  "environment_snapshot_id": "env-82fbbdd5d1bdb65818adb2bdd05c5b4a52bd67e71854b82dc04ad40e1406aebd",
-  "failed_at": "2026-12-05T18:48:04.476534Z",
+  "agent_id": "runner-a7507400-ed96-494e-8e35-b4e8ed24ced1",
+  "base_commit": "a56cc2aea6ea114e63d5659b03b2ba7e894d7cea",
+  "environment_snapshot_id": "env-01de2690f38b8537ae2981ddea74f0f30032ab32790fad1eae70ee383d8f13ec",
+  "failed_at": "2026-12-05T21:45:42.163804Z",
   "generation": 1,
   "item_id": "95d039a9-fe87-47b4-a23d-9fc0429e10ba",
   "item_type": "prompt",
-  "lease_id": "a7b6b74b-d9b4-47ae-9651-32d7538a388b",
+  "lease_id": "58724238-ad33-466b-9c19-ce41d0c18ba0",
   "schema_version": 1,
-  "summary": "agent CLI exited with status 2",
+  "summary": "Operator recovery: producer exited with a generic outline and confirmation request, without creating architecture artifacts or submitting work. The runner then stopped; its success message was based only on exit status. Runner now verifies published submissions before success.",
   "target_path": "prompt-dir/prompts/level-1/rhl_project_design_v0.1.md",
-  "work_branch": "work/prompt-95d039a9-fe87-47b4-a23d-9fc0429e10ba/runner-7145f004-7cfd-4609-bfed-aab4a17a730b-a7b6b74b"
+  "work_branch": "work/prompt-95d039a9-fe87-47b4-a23d-9fc0429e10ba/runner-a7507400-ed96-494e-8e35-b4e8ed24ced1-58724238"
 }
